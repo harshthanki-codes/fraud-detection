@@ -1,0 +1,9 @@
+venv/ 
+1venv/ 
+*.csv 
+*.dll 
+*.lib 
+*.pyd 
+*.jpg 
+*.jpeg 
+*.png 
